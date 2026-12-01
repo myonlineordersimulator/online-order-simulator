@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b3d">
+  <meta name="description" content="A simple interactive online order simulator.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Order Studio">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+  <title>Online Order Simulator</title>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Order Studio home">
+        <span class="brand-mark" aria-hidden="true">OS</span>
+        <span class="brand-name">Order Studio</span>
+      </a>
+      <div class="topbar-actions">
+        <span id="connection-status" class="connection"><i></i> Checking connection</span>
+        <button id="install-button" class="install-button" type="button">Install app</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">ONLINE ORDER SIMULATOR</p>
+          <h1>From your cart<br><span>to their door.</span></h1>
+          <p class="hero-description">Build an order, follow each step, and see how a simple online checkout works.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-box"><span></span><b>ORDER<br>READY</b></div>
+          <div class="art-spark spark-one">✦</div>
+          <div class="art-spark spark-two">✦</div>
+        </div>
+      </section>
+
+      <section class="workspace" aria-label="Order simulator">
+        <div class="catalog-column">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">THE SHOP</p>
+              <h2>Choose your items</h2>
+            </div>
+            <span class="small-note">Demo products</span>
+          </div>
+          <div id="product-grid" class="product-grid"></div>
+        </div>
+
+        <aside class="order-column">
+          <section class="card cart-card">
+            <div class="card-heading">
+              <div>
+                <p class="eyebrow">YOUR CHECKOUT</p>
+                <h2>Shopping cart <span id="cart-count" class="count-pill">0</span></h2>
+              </div>
+              <span class="cart-icon" aria-hidden="true">▱</span>
+            </div>
+            <div id="cart-items" class="cart-items"></div>
+            <div class="cart-total">
+              <span>Order total</span>
+              <strong id="cart-total">₱0.00</strong>
+            </div>
+            <button id="place-order-button" class="checkout-button" type="button" disabled>
+              Place demo order <span aria-hidden="true">→</span>
+            </button>
+            <p class="demo-note">Demo only · No payment is collected</p>
+          </section>
+
+          <section class="card tracking-card">
+            <div class="card-heading">
+              <div>
+                <p class="eyebrow">ORDER TRACKING</p>
+                <h2>Order progress</h2>
+              </div>
+              <span id="order-number" class="order-number">No order yet</span>
+            </div>
+            <div id="order-content" class="order-content"></div>
+          </section>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Online Order Simulator</span>
+      <span>Practice the journey from checkout to delivery.</span>
+    </footer>
+  </div>
+</body>
+</html>
